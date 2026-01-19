@@ -1,0 +1,25 @@
+body {
+  background-color: #e7ddddf0;   
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  background-color: rgb(170, 163, 163);
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 10px;
+}
+
+#photo {
+  width: 300px;
+  margin-top: 20px;
+  display: none;
+}
